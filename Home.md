@@ -94,6 +94,7 @@ Start:
 
 	invasion woods
 		Directions : North - Rusty Gun Store,
+                             East - Abandoned fairgrounds
 		Character : Blake, the Bird Watcher
                 Description: Oh, you found yourself in the middle of the woods. You have watched way too many horror films to know what 
                              happens. Push through as fast as you can!
